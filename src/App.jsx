@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { CartProvider } from './context/CartContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -13,7 +13,7 @@ import NotFound from './pages/NotFound';
 export default function App() {
   return (
     <CartProvider>
-      <BrowserRouter>
+      <HashRouter>
         <ScrollToTop />
         <div className="app-shell">
           <Navbar />
@@ -29,7 +29,7 @@ export default function App() {
           <Footer />
           <Toast />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </CartProvider>
   );
 }
